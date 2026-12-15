@@ -1,0 +1,29 @@
+# Build output
+build/
+out/
+*.class
+
+# Built/downloaded jars (fetch montoya-api.jar from Maven Central, build Quimera.jar yourself,
+# see README "Build from source"), and stray local backups
+*.jar
+# ...except the bundled gadget generator, which the Java deserialization path loads at runtime.
+!src/main/resources/com/b3xal/headeranalyzer/deser/ysoserial-all.jar
+Quimera.jar.bak-*
+
+# Gradle
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Stale local build-helper file list, regenerate with `find src/main/java -name '*.java' > sources.txt`
+sources.txt
+
+# Local-only repository guidance, not part of the published extension
+AGENTS.md
